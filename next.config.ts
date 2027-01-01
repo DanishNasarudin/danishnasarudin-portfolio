@@ -8,6 +8,13 @@ const nextConfig: NextConfig = {
       static: 300, // 300 seconds
     },
   },
+  redirects: async () => [
+    {
+      source: "/portfolio/flatgantt",
+      destination: "/portfolio/flat-gantt",
+      permanent: true,
+    },
+  ],
   headers: async () => [
     {
       source: "/:path*",

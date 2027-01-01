@@ -5,6 +5,7 @@ import { contentData } from "@/lib/data";
 import TransitionEnd from "@/lib/transition-end";
 import { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import Script from "next/script";
 import { Article, WithContext } from "schema-dts";
 
@@ -54,7 +55,8 @@ export default async function Page({
   params: Promise<{ content: string }>;
 }) {
   const { content } = await params;
-  const data = contentData.filter((item) => item.content === content)[0];
+  const data = contentData.find((item) => item.content === content);
+  if (!data) notFound();
 
   const jsonLdArticle: WithContext<Article> = {
     "@context": "https://schema.org",
