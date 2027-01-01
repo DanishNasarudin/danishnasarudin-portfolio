@@ -54,6 +54,14 @@ const ContentSection = ({ className }: Props) => {
               ext_link={content.ext_link}
             />
           ))}
+          {/* Keeps a lone last card at half width on desktop. Padding and
+              border match ContentCell so flex shrinks both equally. */}
+          {row.length === 1 && (
+            <div
+              aria-hidden
+              className="hidden md:block w-full p-4 border-[1px] border-transparent"
+            />
+          )}
         </motion.div>
       ))}
     </section>
