@@ -1,3 +1,6 @@
+import kesynMock1 from "@/public/Mockups/kesyn-1.webp";
+import kesynMock2 from "@/public/Mockups/kesyn-2.webp";
+
 import warrantyMock1 from "@/public/Mockups/warranty-entry-1.webp";
 import warrantyMock2 from "@/public/Mockups/warranty-entry-2.webp";
 import warrantyMock3 from "@/public/Mockups/warranty-entry-3.webp";
@@ -49,6 +52,8 @@ import clerklogo from "@/public/Logo/Logo-14.png";
 import htmllogo from "@/public/Logo/Logo-15.png";
 import ollamalogo from "@/public/Logo/Logo-16.png";
 import ollamadarklogo from "@/public/Logo/Logo-17.png";
+import swiftuilogo from "@/public/Logo/Logo-19.png";
+import swiftdatalogo from "@/public/Logo/Logo-20.png";
 
 export type Content = {
   content: string;
@@ -66,6 +71,25 @@ export type Content = {
 };
 
 export const contentData: Content[] = [
+  {
+    content: "kesyn",
+    title: "Kesyn (iOS App)",
+    sub_desc: "SwiftUI, SwiftData",
+    thumbnail: kesynMock1.src,
+    desc: "A private food and symptom journal for iPhone. Take a photo when you eat, log a reaction when you notice one, and review your photos and reactions together in a timeline. A personal journal, not medical advice.",
+    images: [kesynMock1.src, kesynMock2.src],
+    ext_link: "https://kesyn.app/",
+    stack: [
+      {
+        name: "SwiftUI",
+        src: swiftuilogo.src,
+      },
+      {
+        name: "SwiftData",
+        src: swiftdatalogo.src,
+      },
+    ],
+  },
   {
     content: "flat-gantt",
     title: "FlatGantt (SaaS)",
